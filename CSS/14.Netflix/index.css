@@ -1,0 +1,16 @@
+div{
+    height: 250px;
+    width: 50px;
+    border-right: 50px solid red;
+    border-left: 50px solid red;
+    
+}
+div::before{
+    content:" ";
+    height:100%;
+    width: 100%;
+    box-shadow: 0 0 30px black;
+    background: red;
+    display: block;
+    transform: skew(22deg);
+}

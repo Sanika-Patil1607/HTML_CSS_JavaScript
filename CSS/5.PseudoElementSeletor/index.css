@@ -1,0 +1,15 @@
+p::first-line{
+    color:brown;
+}
+p::first-letter{
+    font-size:50px;
+}
+p::after{
+    content: "😊";
+}
+p::before{
+    content: "😉";
+}
+li::marker{
+    content:"🖤";
+}

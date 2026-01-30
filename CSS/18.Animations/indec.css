@@ -1,0 +1,18 @@
+div{
+    height: 250px;
+    width: 250px;
+    background: black;
+    animation: ani 10s ease-in-out 3s infinite;
+}
+
+@keyframes ani {
+    0%{
+        background: red;
+    }
+    50%{
+        background: purple;
+    }
+    100%{
+        background: chocolate;
+    }
+}

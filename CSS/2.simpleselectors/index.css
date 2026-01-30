@@ -1,0 +1,16 @@
+#h1{
+    color: chocolate;
+}
+h1{
+    background: skyblue;
+}
+.Cc1{
+    text-align: center;
+}
+p,div,h1{
+        font-size: 100px;
+    font-weight: 900;
+}
+*{
+    background: orangered;
+}

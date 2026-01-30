@@ -1,0 +1,14 @@
+h1{
+    text-align: center;
+    font-size: 100px;
+    background: url("https://i.pinimg.com/originals/ef/5e/4b/ef5e4b4d024c66b42311e337ae8ab4cc.gif");
+    background-position: 100px;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+h2{
+    font-size: 100px;
+    background: linear-gradient(pink,green,lightblue,lightyellow);
+    background-clip: text;
+    -webkit-text-fill-color:transparent;
+}

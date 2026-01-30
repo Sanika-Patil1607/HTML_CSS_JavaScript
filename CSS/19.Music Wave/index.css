@@ -1,0 +1,17 @@
+section{
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.wave{
+    height: 80px;
+    width: 5px;
+    background-color: linear-gradient(red,blue);
+    margin: 100px;
+    animation: waves 1s infinite linear;
+
+}

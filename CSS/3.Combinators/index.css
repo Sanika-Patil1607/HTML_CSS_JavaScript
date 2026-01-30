@@ -1,0 +1,14 @@
+div {
+    color: orangered;
+}
+div > p{
+    background-color: black;
+}
+
+div + p{
+    border: 2px solid blue;
+}
+div ~ p{
+    font-size: 50px;
+}
+
